@@ -46,6 +46,8 @@ google-cloud-researcher-agent/
 ├── Dockerfile
 ├── .gitignore
 └── README.md
+```
+
 
 ## 🎯 Project Goals
 
